@@ -1,0 +1,28 @@
+{
+  "total_records": 21100,
+  "sources": {
+    "WorldSteel": 12000,
+    "ecoinvent_sample": 7500,
+    "AusLCI": 1600
+  },
+  "metal_types": {
+    "steel": 13500,
+    "aluminum": 2700,
+    "copper": 2700,
+    "iron": 1200,
+    "gold": 200,
+    "zinc": 200,
+    "nickel": 200,
+    "coal": 200,
+    "lithium": 200
+  },
+  "process_types": {
+    "primary": 12100,
+    "secondary": 4500,
+    "processing": 2000,
+    "intermediate": 1500,
+    "extraction": 1000
+  },
+  "locations": 21,
+  "categories": 12
+}

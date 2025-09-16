@@ -1,0 +1,2 @@
+fuel_type,carbon_intensity_gco2_kwh,source,source_url
+,,Carbon_Trust_UK,https://api.carbonintensity.org.uk/intensity/factors

@@ -1,0 +1,7 @@
+fuel_type,co2_factor_kg_gj,ch4_factor_kg_gj,n2o_factor_kg_gj,source,source_url
+Natural Gas,56.1,0.005,0.0001,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html
+Coal (Bituminous),94.6,0.01,0.0015,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html
+Crude Oil,73.3,0.003,0.0006,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html
+Diesel,74.1,0.003,0.0006,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html
+Gasoline,69.3,0.003,0.0006,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html
+Heavy Fuel Oil,77.4,0.007,0.0006,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html

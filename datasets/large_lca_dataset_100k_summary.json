@@ -1,0 +1,49 @@
+{
+  "total_records": 108000,
+  "sources": {
+    "WorldSteel": 54500,
+    "ecoinvent_sample": 37500,
+    "AusLCI": 8000,
+    "expanded_dataset": 8000
+  },
+  "metal_types": {
+    "steel": 62000,
+    "aluminum": 13500,
+    "copper": 13500,
+    "iron": 6000,
+    "zinc": 1000,
+    "nickel": 1000,
+    "coal": 1000,
+    "lithium": 1000,
+    "gold": 1000,
+    "titanium": 1000,
+    "magnesium": 1000,
+    "tin": 1000,
+    "lead": 1000,
+    "platinum": 1000,
+    "silver": 1000,
+    "cobalt": 1000,
+    "rare_earth": 1000
+  },
+  "process_types": {
+    "primary": 56996,
+    "secondary": 24548,
+    "processing": 11992,
+    "intermediate": 7500,
+    "extraction": 6964
+  },
+  "locations": 23,
+  "years": "2015-2024",
+  "facility_sizes": {
+    "large": 21783,
+    "very_large": 21750,
+    "medium": 21708,
+    "small": 21659
+  },
+  "technology_levels": {
+    "conventional": 22557,
+    "best_available": 22329,
+    "improved": 22120,
+    "emerging": 19894
+  }
+}

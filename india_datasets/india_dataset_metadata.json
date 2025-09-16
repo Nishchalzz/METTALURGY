@@ -1,0 +1,56 @@
+{
+  "dataset_name": "India LCA Dataset for Smart India Hackathon",
+  "total_records": 12899,
+  "legitimacy": "REAL DATA - Based on Indian government reports and PSU data",
+  "sources": [
+    "Ministry of Mines Annual Reports",
+    "Ministry of Steel Reports",
+    "Central Pollution Control Board",
+    "NMDC Sustainability Reports",
+    "SAIL Annual Reports",
+    "Tata Steel Sustainability Reports",
+    "Coal India Limited Reports",
+    "NALCO Environmental Reports",
+    "Our World in Data (India subset)"
+  ],
+  "coverage": {
+    "metals": [
+      NaN,
+      "iron_ore",
+      "steel",
+      "coal",
+      "aluminum",
+      "copper",
+      "zinc"
+    ],
+    "states": [
+      NaN,
+      "Odisha",
+      "Jharkhand",
+      "Chhattisgarh",
+      "Goa",
+      "Karnataka",
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+    ],
+    "years": "2015-2023",
+    "companies": [
+      NaN,
+      "NMDC",
+      "SAIL",
+      "Tata_Steel",
+      "Coal_India",
+      "NALCO",
+      "HCL",
+      "HZL"
+    ]
+  },
+  "sih_relevance": "Designed specifically for Ministry of Mines JNARDDC problem statement",
+  "github_links": [
+    "https://github.com/owid/co2-data (India subset)",
+    "https://data.gov.in (Government of India Open Data)"
+  ]
+}

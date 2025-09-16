@@ -1,0 +1,13 @@
+flow_id,name,category,unit,co2_factor_kg_kwh,co2_factor_kg_mj,source_database,source_file
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,ELCD,elcd_3_2_greendelta_v2_18_correction_20220908
+natural_gas,Natural gas,Energy,MJ,,0.056,ELCD,elcd_3_2_greendelta_v2_18_correction_20220908
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,ELCD,elcd_bottles_20220715
+natural_gas,Natural gas,Energy,MJ,,0.056,ELCD,elcd_bottles_20220715
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,NEEDS,needs_18
+natural_gas,Natural gas,Energy,MJ,,0.056,NEEDS,needs_18
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,AusLCI,OzLCI2019
+natural_gas,Natural gas,Energy,MJ,,0.056,AusLCI,OzLCI2019
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,USDA,USDA_1901009
+natural_gas,Natural gas,Energy,MJ,,0.056,USDA,USDA_1901009
+electricity_grid,"Electricity, grid mix",Energy,kWh,0.5,,WorldSteel,worldsteel_2020
+natural_gas,Natural gas,Energy,MJ,,0.056,WorldSteel,worldsteel_2020

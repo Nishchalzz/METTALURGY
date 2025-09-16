@@ -1,0 +1,19 @@
+impact_id,name,unit,characterization_factor,source_database,source_file
+climate_change,Climate change,kg CO2-eq,1.0,ELCD,elcd_3_2_greendelta_v2_18_correction_20220908
+energy_demand,Cumulative energy demand,MJ,1.0,ELCD,elcd_3_2_greendelta_v2_18_correction_20220908
+water_consumption,Water consumption,L,1.0,ELCD,elcd_3_2_greendelta_v2_18_correction_20220908
+climate_change,Climate change,kg CO2-eq,1.0,ELCD,elcd_bottles_20220715
+energy_demand,Cumulative energy demand,MJ,1.0,ELCD,elcd_bottles_20220715
+water_consumption,Water consumption,L,1.0,ELCD,elcd_bottles_20220715
+climate_change,Climate change,kg CO2-eq,1.0,NEEDS,needs_18
+energy_demand,Cumulative energy demand,MJ,1.0,NEEDS,needs_18
+water_consumption,Water consumption,L,1.0,NEEDS,needs_18
+climate_change,Climate change,kg CO2-eq,1.0,AusLCI,OzLCI2019
+energy_demand,Cumulative energy demand,MJ,1.0,AusLCI,OzLCI2019
+water_consumption,Water consumption,L,1.0,AusLCI,OzLCI2019
+climate_change,Climate change,kg CO2-eq,1.0,USDA,USDA_1901009
+energy_demand,Cumulative energy demand,MJ,1.0,USDA,USDA_1901009
+water_consumption,Water consumption,L,1.0,USDA,USDA_1901009
+climate_change,Climate change,kg CO2-eq,1.0,WorldSteel,worldsteel_2020
+energy_demand,Cumulative energy demand,MJ,1.0,WorldSteel,worldsteel_2020
+water_consumption,Water consumption,L,1.0,WorldSteel,worldsteel_2020

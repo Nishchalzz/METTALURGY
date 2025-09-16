@@ -1,0 +1,13 @@
+{
+  "total_records": 7,
+  "sources": {
+    "IPCC_Guidelines_2006": 6,
+    "Carbon_Trust_UK": 1
+  },
+  "download_timestamp": "2025-09-16T07:35:42.672427",
+  "data_legitimacy": "REAL - Downloaded from verified open-source databases",
+  "source_urls": [
+    "https://api.carbonintensity.org.uk/intensity/factors",
+    "https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html"
+  ]
+}

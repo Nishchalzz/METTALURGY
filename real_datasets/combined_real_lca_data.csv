@@ -1,0 +1,8 @@
+fuel_type,carbon_intensity_gco2_kwh,source,source_url,co2_factor_kg_gj,ch4_factor_kg_gj,n2o_factor_kg_gj
+,,Carbon_Trust_UK,https://api.carbonintensity.org.uk/intensity/factors,,,
+Natural Gas,,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,56.1,0.005,0.0001
+Coal (Bituminous),,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,94.6,0.01,0.0015
+Crude Oil,,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,73.3,0.003,0.0006
+Diesel,,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,74.1,0.003,0.0006
+Gasoline,,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,69.3,0.003,0.0006
+Heavy Fuel Oil,,IPCC_Guidelines_2006,https://www.ipcc-nggip.iges.or.jp/public/2006gl/index.html,77.4,0.007,0.0006
